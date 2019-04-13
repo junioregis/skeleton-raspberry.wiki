@@ -1,0 +1,1 @@
+This is a complete guide to configure your Raspberry Pi.
